@@ -77,9 +77,15 @@ Set the implementation variables of `GNNativeAdRequestListener` interface.
     ```
 
 6. Load NativeAds  
+ - single Ad.
     ```java
     nativeAdRequest.loadAds(this);
     ```
+ - multi Ad.
+   ```java
+   nativeAdRequest.multiLoadAds(this)
+   ```
+
 this parameter sets Context of App.
 
 7. Implement `GNNativeAdRequestListener` interface  
@@ -238,6 +244,11 @@ If it returns `true`, you will need to request AppSide `landingURL`.
 
 - To view the new ads, you will need to re-acquire Native advertising.
 
+   - single Ad.
     ```java
     nativeAdRequest.loadAds(this);
     ```
+ - multi Ad.
+   ```java
+   nativeAdRequest.multiLoadAds(this)
+   ```
